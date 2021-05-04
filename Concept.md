@@ -1,4 +1,3 @@
-# Concept
 
 My game will be a 2D platformer and follow the character of Seymour, a young college student who experiences a vision of the future. Asleep one night, he has a troubling dream of the world - bleak, on fire, and destroyed. He dismisses it as an odd nightmare once he wakes up. However, as he leaves his bedroom a portal appears- and transports him to this future. He must traverse the dangerous landscape, travelling through portals to find his way home.
 
