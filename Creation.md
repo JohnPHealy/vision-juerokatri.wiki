@@ -1,0 +1,4 @@
+I wanted this game to be as good as possible, while working with my skill level and time allocated. 
+
+
+Firstly, I planned out a level using white-boxing. This made me aware of the dynamics of the game and what kind of mechanics I would need. In order to be efficient, I decided I would reuse assets from my previous project, including many scripts. This allowed me to save time to allocate towards other parts of the project. Player movement was a main focus for the game, as it is a 2D platformer. I wanted the movement to feel satisfying for the player, so I extensively play tested this aspect. I asked questions on whether the player felt too floaty or slippery, and after tweaking the movement many times, I settled on the movement that is in the final game. One tester had pointed out that the jump was too powerful, which was extremely useful in shifting the dynamics of the level and movement.
