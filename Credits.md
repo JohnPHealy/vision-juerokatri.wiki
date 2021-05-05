@@ -15,3 +15,5 @@ Making animations: https://www.youtube.com/watch?v=FTxQKHG5WCA
 Fire noise effect: https://www.youtube.com/watch?v=irKZNSj-jlI
 
 Violin suspense noise: https://www.youtube.com/watch?v=0vKMa7-yAQg
+
+Eerie sound: https://freesound.org/people/old_waveplay/sounds/187499/
