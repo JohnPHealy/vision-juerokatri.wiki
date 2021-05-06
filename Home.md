@@ -1,1 +1,1 @@
-Welcome to the vision-juerokatri wiki!
+Link to itch.io: https://juerokatri.itch.io/vision 
