@@ -16,6 +16,8 @@ Fire noise effect: https://www.youtube.com/watch?v=irKZNSj-jlI
 
 Violin suspense noise: https://www.youtube.com/watch?v=0vKMa7-yAQg
 
+Ambience sound effect: https://freesound.org/people/lwdickens/sounds/275237/
+
 Eerie sound: https://freesound.org/people/old_waveplay/sounds/187499/
 
 End song soundtrack: https://www.youtube.com/watch?v=wMfwS3xsH0s&t=13s
