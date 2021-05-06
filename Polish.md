@@ -1,0 +1,1 @@
+I added some polish to the game to make it just that bit better. I added some sounds and a particle system in level 0. These were not difficult to implement, but I think they added a lot to the game.
