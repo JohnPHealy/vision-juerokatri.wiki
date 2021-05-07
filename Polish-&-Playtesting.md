@@ -1,0 +1,5 @@
+I added some polish to the game to make it just that bit better. I added some sounds and a particle system in level 0. These were not difficult to implement, but I think they added a lot to the game.
+
+I play-tested the game constantly. Every time I felt that a significant change had been made, I asked a friend or several friends to test out the build. This was extremely useful and valuable to me. There were suggestions to add more art, which I did and subsequently received good feedback on. 
+
+I learned a lot through making this game, and I'm proud of how it turned out. Planning and testing turned out to be huge factors and I realized the importance of them. I also realized that I shouldn't have made the animations so early in the development process, as it stunted the development of the player's mechanics. All in all, I ended up with a game I am happy with and feel like I learned a lot from. 
